@@ -3,6 +3,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { increment, decrement } from "../redux/CounterSlice.jsx";
 import { changeName } from "../redux/UserNameSlice.jsx";
 import DisplayProduct from "../redux/DisplayProduct.jsx";
+import Lazyloading from "../Lazyloading/Lazyloading.jsx";
 
 const Homepage = () => {
   const dispatch = useDispatch();
@@ -29,6 +30,7 @@ const Homepage = () => {
       {/* <Userobject /> */}
       {/* <h1>Name : {userName}</h1> */}
       <DisplayProduct />
+      <Lazyloading />
     </>
   );
 };
