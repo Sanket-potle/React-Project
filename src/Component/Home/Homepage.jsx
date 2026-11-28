@@ -4,6 +4,7 @@ import { increment, decrement } from "../redux/CounterSlice.jsx";
 import { changeName } from "../redux/UserNameSlice.jsx";
 import DisplayProduct from "../redux/DisplayProduct.jsx";
 import Lazyloading from "../Lazyloading/Lazyloading.jsx";
+import LearnFormik from "../Form/LearnFormik.jsx";
 
 const Homepage = () => {
   const dispatch = useDispatch();
@@ -14,11 +15,11 @@ const Homepage = () => {
   };
   return (
     <>
-      <h1>Change Name: {data}</h1>
+      {/* <h1>Change Name: {data}</h1> */}
 
-      <button onClick={() => handleClick()}>Change Name</button>
+      {/* <button onClick={() => handleClick()}>Change Name</button> */}
 
-      <h1>Homepage</h1>
+      {/* <h1>Homepage</h1> */}
       {/* {data} */}
       {/* <button onClick={handleIncrement}>Increment</button> */}
       {/* <button onClick={handleDecrement}>Decrement</button> */}
@@ -29,8 +30,9 @@ const Homepage = () => {
       {/* <Lecture6 /> */}
       {/* <Userobject /> */}
       {/* <h1>Name : {userName}</h1> */}
-      <DisplayProduct />
-      <Lazyloading />
+      {/* <DisplayProduct /> */}
+      {/* <Lazyloading /> */}
+      <LearnFormik/>
     </>
   );
 };
