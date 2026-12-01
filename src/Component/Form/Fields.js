@@ -1,18 +1,18 @@
-export const Fields = [
+const Fields = [
   {
     type: "text",
     name: "username",
     placeholder: "Enter your name",
   },
   {
-    type: "password",
-    name: "password",
-    placeholder: "Enter your password",
-  },
-  {
     type: "text",
     name: "fname",
     placeholder: "Enter your father name",
+  },
+  {
+    type: "password",
+    name: "password",
+    placeholder: "Enter your password",
   },
   {
     type: "select",
@@ -26,3 +26,5 @@ export const Fields = [
     options: ["Male", "Female", "Others"],
   },
 ];
+
+export default Fields;

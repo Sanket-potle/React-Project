@@ -1,5 +1,5 @@
 import { useFormik } from "formik";
-import { Fields } from "./Fields";
+import Fields from "./Fields";
 const initalstate = {
   username: "",
   password: "",
@@ -15,19 +15,18 @@ const LearnFormik = () => {
     switch (field.type) {
       case "radio":
         return field.options.map((option) => {
-          return field.options.map((option) => {
-            return (
-              <>
-                <input
-                  type="radio"
-                  value={option}
-                  name={field.name}
-                  onChange={formik.handleChange}
-                />
-                <label>{option}</label>
-              </>
-            );
-          });
+          return (
+            <>
+              <input
+                type="radio"
+                value={option}
+                name={field.name}
+                checked={option === formik.values.gender}
+                onChange={formik.handleChange}
+              />
+              <label>{option}</label>
+            </>
+          );
         });
 
       case "select":
@@ -43,7 +42,7 @@ const LearnFormik = () => {
         return (
           <input
             type="text"
-            {...formik.getFieldProps("field.name")}
+            {...formik.getFieldProps(field.name)}
             placeholder={field.placeholder}
           />
         );
